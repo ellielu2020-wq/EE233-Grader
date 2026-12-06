@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Archive\**" />
+    <Compile Remove="Beta\**" />
+    <Compile Remove="Prod\**" />
+    <EmbeddedResource Remove="Archive\**" />
+    <EmbeddedResource Remove="Beta\**" />
+    <EmbeddedResource Remove="Prod\**" />
+    <None Remove="Archive\**" />
+    <None Remove="Beta\**" />
+    <None Remove="Prod\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Snips.cs" />
+  </ItemGroup>
+
+</Project>

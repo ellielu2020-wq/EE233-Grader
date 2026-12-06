@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "EE233.GraderDemo": {
+      "commandName": "Project",
+      "commandLineArgs": "/AssignmentInfoManager /EvaluateAssignmentInfo \"C:\\Users\\gmyers\\OneDrive - UAB - The University of Alabama at Birmingham\\Development\\.NET\\EEnnn.Tools\\EE233.GraderDemo\\bin\\Debug\\net10.0\" P2"
+    }
+  }
+}

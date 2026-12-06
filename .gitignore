@@ -1,0 +1,7 @@
+obj/
+bin/
+.vs/
+students.txt
+*.user
+students.txt
+Students.txt
